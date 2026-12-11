@@ -28,7 +28,7 @@ Game ini bertujuan untuk memberikan media pembelajaran interaktif dan menarik da
 
 ## Akses Permainan
 Game dapat dimainkan melalui:
-[Masukkan tautan game itch.io]
+https://tristanr8.itch.io/beta
 
 ## Source Code
 Repository ini berisi file project Unity yang digunakan dalam proses pengembangan game, termasuk aset, scene, script, dan konfigurasi project.
