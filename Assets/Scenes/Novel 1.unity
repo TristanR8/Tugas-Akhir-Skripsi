@@ -15210,8 +15210,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.6781006, y: 219}
-  m_SizeDelta: {x: 753.3562, y: 160}
+  m_AnchoredPosition: {x: 14.08, y: 213}
+  m_SizeDelta: {x: 791.81, y: 160}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1091542949
 MonoBehaviour:
@@ -15235,10 +15235,10 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 3981405fa39994845aea39a30ed89808, type: 3}
-    m_FontSize: 29
+    m_FontSize: 25
     m_FontStyle: 1
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 2
     m_MaxSize: 300
     m_Alignment: 3
     m_AlignByGeometry: 0
@@ -15246,8 +15246,9 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Jadi anak-anak menurut voting ini 3 tempat wisata teratas silakan tentukan
-    kalian akan study tour kemana
+  m_Text: Anak-anak, berdasarkan hasil voting, berikut adalah tiga tempat wisata
+    yang paling banyak dipilih. Sekarang, silakan tentukan tempat yang ingin kalian
+    kunjungi untuk kegiatan study tour!
 --- !u!222 &1091542950
 CanvasRenderer:
   m_ObjectHideFlags: 0
